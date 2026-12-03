@@ -15,20 +15,21 @@ Egy létező digitális szolgáltatás használhatósági és akadálymentesség
 
 ## Vizsgált szolgáltatás
 
-Kifli.hu – online élelmiszer-webshop.
+INCI Beauty – kozmetikumokat elemző mobilalkalmazás.
 
-A vizsgált feladat egy fehérjében gazdag tejtermék kiválasztása, termékinformációinak megtekintése és kosárba helyezése volt.
+A vizsgált feladat egy kozmetikai termék megkeresése, termékadatlapjának és összetevőinek megtekintése, valamint a kapcsolódó termékinformációk és felhasználói vélemények áttekintése volt.
 
 ## Elkészült feladatok
 
 - A felhasználói folyamat végigjárása és képernyőképek készítése.
-- Hat használhatósági és akadálymentességi lelet dokumentálása.
-- Kézi billentyűzetes akadálymentességi próba.
-- Kontrasztmérések elvégzése.
+- Hat annotált használhatósági lelet dokumentálása.
+- A problémák megjelölése a képernyőképeken.
+- Kontrasztmérés elvégzése, amelynek eredménye 6,36:1 lett, így megfelel a WCAG AA normál szövegre vonatkozó követelményének.
+- Kézi akadálymentességi próba dokumentálása. A böngészős Tab billentyűs teszt mobilalkalmazás esetén nem volt közvetlenül alkalmazható.
 - A felület hat állapotának vizsgálata.
 - A leletek súlyosság szerinti értékelése.
-- A korábban elkészített persona frissítése.
-- Három használhatósági és akadálymentességi kockázat megfogalmazása a FoodLens projekthez.
+- A korábban elkészített persona frissítése az audit tanulságai alapján.
+- A FoodLens projekthez kapcsolódó használhatósági és akadálymentességi kockázatok megfogalmazása.
 
 ## Ellenőrizhető eredmény
 
@@ -36,4 +37,4 @@ https://www.figma.com/board/N3XTdSD0sotSGTsQkYJJzy/3.-h%C3%A1zi-feladat?node-id=
 
 ## Megjegyzés
 
-A vizsgálat a Kifli.hu weboldalának egy konkrét vásárlási folyamatára korlátozódott. A megállapítások a vizsgálat során tapasztalt működésen és a rendelkezésre álló képernyőképeken alapulnak.
+A vizsgálat az INCI Beauty mobilalkalmazás egy konkrét termékkeresési és -elemzési folyamatára korlátozódott. A megállapítások a vizsgálat során tapasztalt működésen és a rendelkezésre álló képernyőképeken alapulnak. A nem megfigyelt állapotokat nem tekintettük bizonyított hibának. A kontrasztmérés egy kiválasztott szövegrészre vonatkozott, a böngészős billentyűzetes navigáció teljes körű ellenőrzése pedig nem történt meg.
