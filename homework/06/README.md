@@ -8,14 +8,18 @@
 
 A feladat célja egy funkcionális, alacsony részletességű wireframe elkészítése Figmában. A hangsúly a képernyők szerkezetén, az információs hierarchián és az elemek elrendezésén van, nem a végleges vizuális megjelenésen.
 
-## Elkészített képernyők
+## Elkészített képernyők és állapotok
 
-A FoodLens alkalmazás fő felhasználói folyamatához négy képernyő került kiválasztásra:
+A FoodLens fő felhasználói folyamatához az alábbi képernyők készültek el:
 
-1. **01 – Kezdőlap:** a vonalkód beolvasásának és a termékkeresésnek a kiindulópontja.
-2. **02 – Vonalkód beolvasása:** a termék vonalkódjának beolvasására szolgáló képernyő.
-3. **03 – Termék adatlapja:** a kiválasztott termék alapadatainak és értékelésének megjelenítése.
-4. **04 – Összetevők elemzése:** az összetevők részletes bemutatása és értékelése.
+1. **01 – Kezdőképernyő:** a vonalkód beolvasásának és a termékkeresésnek a kiindulópontja.
+2. **01B – Üres állapot:** a kezdőképernyő olyan állapota, amikor még nincs megtekintett termék.
+3. **02 – Vonalkód beolvasása:** a termék vonalkódjának beolvasására szolgáló képernyő.
+4. **03 – Termékadatlap:** a kiválasztott termék alapadatainak, tápértékeinek és értékelésének megjelenítése.
+5. **03B – Sikertelen vonalkód-beolvasás:** hibaállapot, amely akkor jelenik meg, ha a beolvasott vonalkódhoz nem található termék.
+6. **04 – Összetevők elemzése:** az összetevők részletes bemutatása és értékelése.
+
+Emellett elkészült a kezdőképernyő nagyobb, asztali kijelzőre szánt változata is.
 
 ## Tervezési szempontok
 
@@ -24,6 +28,7 @@ A wireframe-ek kialakításánál az alábbi szempontok voltak fontosak:
 - A képernyők a korábban elkészített sitemaphez és user flow-hoz igazodnak.
 - A fő felhasználói folyamat a kezdőlaptól a termék összetevőinek elemzéséig vezet.
 - A képernyők egyértelműen elkülönülő feladatokat látnak el.
+- A különböző állapotok segítségével a normál és a hibás felhasználói helyzetek is megjelennek.
 - A hangsúly az információk sorrendjén és a fő műveletek elérhetőségén van.
 - A kialakítás később továbbfejleszthető és vizuálisan finomítható.
 
@@ -31,9 +36,9 @@ A wireframe-ek kialakításánál az alábbi szempontok voltak fontosak:
 
 A képernyők Figmában készültek, frame-ek és különálló rétegek felhasználásával.
 
-Az Auto Layout célja az összetartozó elemek következetes elrendezése, valamint az, hogy a tartalom változásakor a komponensek megfelelően alkalmazkodjanak.
+Az Auto Layout az összetartozó elemek következetes elrendezését és a tartalom változásához való alkalmazkodást segíti. A tervezés során többek között kártyák, szöveges elemek és képernyőrészek elrendezésénél került alkalmazásra.
 
-A wireframe-ek jelenlegi állapota a további fejlesztés alapjául szolgál. A komponensek, állapotok és reszponzív viselkedés később tovább finomítható.
+A főképernyő nagyobb kijelzőre szánt változata a rendelkezésre álló hely eltérő kihasználását szemlélteti.
 
 ## Kapcsolódó anyagok
 
@@ -42,4 +47,4 @@ A wireframe-ek jelenlegi állapota a további fejlesztés alapjául szolgál. A 
 
 ## Megjegyzés
 
-A jelenlegi cél a feladatok teljesítése és dokumentálása. A wireframe-ek nem tekintendők végleges UI-terveknek; a későbbi fejlesztés során módosíthatók és továbbfejleszthetők.
+A wireframe-ek nem tekintendők végleges UI-terveknek. Elsődleges céljuk a felhasználói folyamatok, a képernyők szerkezetének és az információk elrendezésének bemutatása. A későbbi fejlesztés során a kialakítás tovább módosítható és finomítható.
