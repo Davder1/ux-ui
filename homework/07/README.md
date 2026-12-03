@@ -2,7 +2,7 @@
 
 ## Projekt: FoodLens
 
-A feladat célja a FoodLens alkalmazás interaktív prototípusának kialakítása volt Figma segítségével. A prototípus a fő felhasználói folyamatot mutatja be, és lehetővé teszi a képernyők közötti navigáció kipróbálását.
+A feladat célja a FoodLens alkalmazás interaktív prototípusának kialakítása volt Figma segítségével. A prototípus a fő felhasználói folyamatot mutatja be, és lehetővé teszi a képernyők közötti navigáció, valamint a fontosabb interakciók kipróbálását.
 
 ## 1. Prototípus és interakciók
 
@@ -15,7 +15,7 @@ A prototípusban a különböző gombok és interaktív elemek a hozzájuk tarto
 3. Termék adatlapja
 4. Összetevők elemzése
 
-A prototípusban a navigáció mellett a visszalépési lehetőségek és a fő folyamat szempontjából fontos interakciók is szerepet kapnak.
+A prototípusban a sikeres és sikertelen vonalkód-beolvasás külön útvonalként is kipróbálható. A képernyők közötti navigáció mellett a visszalépési lehetőségek és a fő folyamat szempontjából fontos interakciók is működnek.
 
 ## 2. Forgatókönyv és felhasználói feladat
 
@@ -47,6 +47,8 @@ A felhasználó sikeresen eljut a kiválasztott termék összetevőinek elemzés
 ### Funkcionális korlátok
 
 - A prototípus elsősorban a fő felhasználói folyamat bemutatására készült.
+- A képernyők közötti navigáció és a visszalépési lehetőségek interaktívak.
+- A sikeres és sikertelen vonalkód-beolvasás külön útvonalként szimulálható.
 - Nem minden funkció rendelkezik teljes körű működéssel.
 - A felhasználói preferenciák beállítása nem feltétlenül módosítja automatikusan a termékek értékelését.
 - Az alkalmazás nem kezel valódi felhasználói fiókokat vagy személyes adatokat.
@@ -61,8 +63,10 @@ A felhasználó sikeresen eljut a kiválasztott termék összetevőinek elemzés
 
 A prototípus célja a FoodLens alapvető felhasználói élményének és fő funkcióinak szemléltetése. A hangsúly a termék kiválasztásától az összetevők elemzéséig tartó folyamaton, valamint a képernyők közötti navigáción van.
 
-A prototípus nem egy teljesen működő alkalmazás, hanem a koncepció és a tervezett felhasználói folyamat interaktív modellje.
+A prototípus lehetőséget biztosít a fő felhasználói útvonal, valamint a sikeres és sikertelen beolvasási folyamat kipróbálására.
+
+Nem egy teljesen működő alkalmazás, hanem a koncepció és a tervezett felhasználói folyamat interaktív modellje.
 
 ## 5. Figma-prototípus
 
-**Figma-link:** https://www.figma.com/design/bAqRqEFKLJiSnopqW9xEyH/FoodLens-%E2%80%93-Mobile-App?node-id=21-2&t=yO25HsN8RvNhUtAq-1
+**Figma-link:** https://www.figma.com/proto/bAqRqEFKLJiSnopqW9xEyH/FoodLens-%E2%80%93-Mobile-App?node-id=30-3&p=f&t=mnVnB0r0qZL9M63C-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=30%3A3
