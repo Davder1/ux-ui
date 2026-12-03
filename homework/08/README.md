@@ -25,7 +25,7 @@ A Figma Design fájlban létrejött egy külön `UI-irányelv` oldal, amely a Fo
 
 ### Színpaletta
 
-Létrejött a `Paletta` nevű Color collection, amely az alkalmazás alapvető színeit tartalmazza:
+Létrejött a `Paletta` nevű változógyűjtemény, amely az alkalmazás alapvető színeit tartalmazza:
 - Zöld árnyalatok.
 - Semleges színek.
 - Siker, figyelmeztetés és hiba állapotszínek.
@@ -33,7 +33,7 @@ Létrejött a `Paletta` nevű Color collection, amely az alkalmazás alapvető s
 
 ### Szemantikus változók és témák
 
-Létrejött a `Téma` nevű Color collection, amely a színek felhasználási szerepét határozza meg.
+Létrejött a `Téma` nevű változógyűjtemény, amely a színek felhasználási szerepét határozza meg.
 
 A változók többek között:
 - `szöveg/elsődleges`
@@ -64,6 +64,8 @@ Létrejött a `Térközök` nevű Number collection.
 | térköz/4 | 24 |
 | térköz/5 | 32 |
 | térköz/6 | 48 |
+
+A térközváltozók az Auto Layout elemek térközeinek és belső margóinak egységes beállítását szolgálják.
 
 ### Tipográfia
 
@@ -98,19 +100,18 @@ A választott betűcsalád az Inter.
 
 ## 5. Hozzáférhetőség és kontraszt
 
-A normál szöveg és háttér közötti kontraszt célértéke legalább 4,5:1, a nagy méretű szövegeké és információt hordozó felületi elemeké legalább 3:1.
+A normál szöveg és háttér közötti kontraszt célértéke legalább 4,5:1, a nagy méretű szövegeké és az információt hordozó felületi elemeké legalább 3:1.
 
 A sikeres, figyelmeztető és hibás állapotokat nem kizárólag színnel kell megkülönböztetni.
 
-## 6. További teendők
+A világos és sötét mód színösszeállításai a Figma változóival kerültek kialakításra. A sötét mód működését az `01B – Üres állapot` képernyőn ellenőriztük.
 
-A változók és stílusok létrehozása megtörtént, azonban a teljes alkalmazás egységesítése még hátravan.
+## 6. A UI-irányelv alkalmazása
 
-A következő lépések:
-- A szemantikus színváltozók alkalmazása a végleges képernyőkön.
-- A szövegstílusok alkalmazása a képernyők szövegein.
-- A térközváltozók hozzárendelése az Auto Layout elemekhez.
-- A világos és sötét mód működésének ellenőrzése.
-- A kontrasztarányok ellenőrzése a tényleges felületeken.
+A létrehozott változók és stílusok alkalmazásra kerültek a FoodLens képernyőin:
+- A színek szemantikus változókhoz kapcsolódnak.
+- A szövegek az előre létrehozott Text Style-okat használják.
+- A térközök a létrehozott számváltozók alapján kerültek beállításra.
+- A világos és sötét témák közötti váltás működését egy külön képernyőn ellenőriztük.
 
-Ezeket a lépéseket a képernyők elrendezésének véglegesítése után érdemes elvégezni.
+A UI-irányelv célja, hogy a későbbi képernyők kialakítása is következetesen kövesse az alkalmazás vizuális rendszerét.
